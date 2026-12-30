@@ -1,2 +1,5 @@
-2026/12/25-18:03:32.890 5688 Creating DB D:\My Documents\Appa\Apps\JuteMac\JuteMac.exe.WebView2\EBWebView\Default\Local Storage\leveldb since it was missing.
-2026/12/25-18:03:33.189 5688 Delete type=3 #1
+2026/12/30-20:03:49.270 4e64 Recovering log #6
+2026/12/30-20:03:49.270 4e64 Level-0 table #8: started
+2026/12/30-20:03:49.270 4e64 Level-0 table #8: 0 bytes OK
+2026/12/30-20:03:49.526 4e64 Delete type=0 #6
+2026/12/30-20:03:49.526 4e64 Delete type=3 #4

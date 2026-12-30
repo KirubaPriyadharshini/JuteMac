@@ -7,3 +7,30 @@
 2026-12-25 12:33:32.422: [INFO] BookmarksLoadDropped droppedNodes=0
 2026-12-25 12:33:32.422: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
 2026-12-25 12:38:50.172: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-29 15:21:44.291: [INFO] CurrentProfilePath: D:\JuteMac\JuteMac\JuteMac.exe.WebView2\EBWebView\Default
+2026-12-29 15:21:44.291: [INFO] Profiles total count: 1
+2026-12-29 15:21:44.291: [INFO] Profile: name=Profile 1 path=D:\JuteMac\JuteMac\JuteMac.exe.WebView2\EBWebView\Default lastActive=null
+2026-12-29 15:21:44.291: [INFO] LastUsedProfileDir: D:\JuteMac\JuteMac\JuteMac.exe.WebView2\EBWebView\Default
+2026-12-29 15:21:44.291: [INFO] OnDoneLoading sync enabled: 0
+2026-12-29 15:21:44.291: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-29 15:21:44.291: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-29 15:21:44.291: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-29 15:28:45.259: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-30 08:49:51.548: [INFO] CurrentProfilePath: D:\JuteMac\JuteMac\JuteMac.exe.WebView2\EBWebView\Default
+2026-12-30 08:49:51.548: [INFO] Profiles total count: 1
+2026-12-30 08:49:51.548: [INFO] Profile: name=Profile 1 path=D:\JuteMac\JuteMac\JuteMac.exe.WebView2\EBWebView\Default lastActive=null
+2026-12-30 08:49:51.548: [INFO] LastUsedProfileDir: D:\JuteMac\JuteMac\JuteMac.exe.WebView2\EBWebView\Default
+2026-12-30 08:49:51.548: [INFO] OnDoneLoading sync enabled: 0
+2026-12-30 08:49:51.548: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-30 08:49:51.548: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-30 08:49:51.548: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-30 13:55:28.289: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-30 14:33:48.909: [INFO] CurrentProfilePath: D:\JuteMac\JuteMac\JuteMac.exe.WebView2\EBWebView\Default
+2026-12-30 14:33:48.909: [INFO] Profiles total count: 1
+2026-12-30 14:33:48.909: [INFO] Profile: name=Profile 1 path=D:\JuteMac\JuteMac\JuteMac.exe.WebView2\EBWebView\Default lastActive=null
+2026-12-30 14:33:48.909: [INFO] LastUsedProfileDir: D:\JuteMac\JuteMac\JuteMac.exe.WebView2\EBWebView\Default
+2026-12-30 14:33:48.909: [INFO] OnDoneLoading sync enabled: 0
+2026-12-30 14:33:48.909: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-30 14:33:48.909: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-30 14:33:48.909: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-30 14:46:25.652: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
